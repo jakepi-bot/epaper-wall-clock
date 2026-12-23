@@ -1,0 +1,16 @@
+# firmware
+secrets.h
+
+# python
+__pycache__/
+*.pyc
+
+# build output
+build/
+*.bin
+*.elf
+*.map
+
+# editors / OS
+.DS_Store
+*.swp
